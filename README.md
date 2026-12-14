@@ -15,4 +15,3 @@
 ![JavaScript](https://shields.io)
 ![Git](https://shields.io)
 ![VS Code](https://shields.io)
-
