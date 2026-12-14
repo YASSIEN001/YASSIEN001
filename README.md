@@ -10,8 +10,4 @@
 
 ### Languages & Tools
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Git](https://shields.io)
-![VS Code](https://shields.io)
+![My Skills](https://skillicons.dev)
