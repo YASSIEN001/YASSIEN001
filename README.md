@@ -10,4 +10,5 @@
 
 ### Languages & Tools
 
-![My Skills](https://skillicons.dev)
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), Responsive Design
+- **Tools & Workflow:** Git, GitHub, VS Code
